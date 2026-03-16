@@ -1,17 +1,11 @@
-Welcome to the Diabetes-Management-Application wiki!
+# # mHealth Diabetes Management Application Wiki
 
-Installation and
-User Guide
-Installation Guide
-Step 1:
-Navigate to the website: https://diabetes-management-application.vercel.app/
-Step 2:
-Click the bottom middle icon, “Share”
-Step 3:
-Click the “Add to Home Screen” button
-Step 4:
-Once you finished last step you will see the application on your phone home
-screen
+## ## Installation Guide
+
+Step 1: Navigate to the website: https://diabetes-management-application.vercel.app/
+Step 2: Click the bottom middle icon, “Share”
+Step 3: Click the “Add to Home Screen” button
+Step 4: Once you finished last step you will see the application on your phone home screen
 
 -- 1 of 16 --
 
