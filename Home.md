@@ -1,16 +1,16 @@
-# # mHealth Diabetes Management Application Wiki
+# mHealth Diabetes Management Application Wiki
 
-## ## Installation Guide
+## Installation Guide
 
 Step 1: Navigate to the website: https://diabetes-management-application.vercel.app/
 Step 2: Click the bottom middle icon, “Share”
 Step 3: Click the “Add to Home Screen” button
 Step 4: Once you finished last step you will see the application on your phone home screen
 
--- 1 of 16 --
+## User Guide
 
-User Guide:
-Introduction
+### Introduction
+
 The aim of this project is to design and prototype a mobile health (mHealth) application to
 support individuals with type 2 diabetes, particularly in low- and middle-income countries
 (LMICs). The app is focused on improving blood sugar control, medication adherence, and
@@ -25,9 +25,8 @@ If a user exits and closes the app, they will have to log in again.
 Users can view/add/edit their glucose, insulin, and general logs as well as add new reminders
 when they are offline.
 
--- 2 of 16 --
+### Function Demonstration
 
-Function Demonstration
 The application supports two languages, which are English and Nepali. Users can switch
 languages to the upper left corner.
 The logo button at the upper middle navigates the user to their homepage when clicked on.
@@ -39,9 +38,8 @@ when clicked on. The setting page is similar to the onboarding page; users can e
 profile on this page. There will be two more buttons on this page. One is for users to save
 their settings; another one is used for logging out.
 
--- 3 of 16 --
+### Welcome Page
 
-Welcome Page:
 In the welcome page users can register account.
 After you register, users can log in to the application.
 Login Page:
@@ -49,9 +47,8 @@ Login Page:
 - Password
 - Show/Hide password feature
 
--- 4 of 16 --
+### Registration Screen
 
-Registration Screen:
 4 fields required:
 - Phone number
 - Password:
@@ -68,9 +65,8 @@ o Doctor
 o Family
 Clicking “Register” Goes to Onboarding View
 
--- 5 of 16 --
+### Onboarding Profiles
 
-Onboarding Profiles:
 Patient Onboarding/Profile
 Patient Profile Fields needed:
 - Patient ID (cannot be changed, unique)
@@ -89,9 +85,8 @@ o Type 1
 o Type 2
 o Gestational
 
--- 6 of 16 --
+### Doctor Onboarding/Profile
 
-Doctor Onboarding/Profile
 Doctor Profile Fields needed:
 - Doctor ID (cannot be changed, unique)*
 - Full Name*
@@ -106,9 +101,8 @@ Family Member Profile Fields needed:
 - Date of Birth*
 - Address*
 
--- 7 of 16 --
+### Home Page
 
-Home Page
 Patient Home Page
 - Text field for username (Patient name)
 - Log Data
@@ -125,9 +119,8 @@ users to a page where they can see the doctors and
 family members they have connected to, and any
 incoming requests for connections.
 
--- 8 of 16 --
+### Doctor Home Page
 
-Doctor Home Page
 - Text field for (Doctor name)
 - View Patients
 Clicking “View Patients” button will redirect users to
@@ -142,16 +135,14 @@ page where they can view connections to patients,
 outgoing requests to patients and a search bar to
 look for patients to send requests to.
 
--- 9 of 16 --
+### Setting Page
 
-Setting Page:
 Similar to the onboarding page, users can edit and
 save their profile on this page. Users also can log
 out of their accounts on this page.
 
--- 10 of 16 --
+### Logging Data
 
-Logging Data:
 Logging Glucose
 - Calendar text
 o Click to change date, to view previous
@@ -168,9 +159,8 @@ o Users should save data after logging and
 not move to other tabs, or else they will
 lose their data
 
--- 11 of 16 --
+### Logging Insulin
 
-Logging Insulin
 - Calendar text
 o Click to change date, to view previous
 entries
@@ -192,9 +182,8 @@ o Users should save data after logging and
 not move to other tabs, or else they will
 lose their data
 
--- 12 of 16 --
+### Set Reminder
 
-Set Reminder:
 Users need to click the “Enable” button to received
 notifications on their phone
 Add Reminder button (details below)
@@ -218,9 +207,8 @@ monthly
 - Cancel
 - Save
 
--- 13 of 16 --
+### Patient Connections
 
-Patient Connections:
 Patient Connections Page
 Current Connections of any doctor or family
 member
@@ -242,9 +230,8 @@ Outgoing requests are requests that have not been
 accepted or declined by a patient
 - Cancel button: cancels request
 
--- 14 of 16 --
+### FamilyMember Connections
 
-FamilyMember Connections:
 Family members can add patient connection by
 searching for the patient's ID. Once you search for
 the ID, it will have a pop-up for the patient
@@ -258,9 +245,8 @@ Outgoing requests are requests that have not been
 accepted or declined by a patient
 - Cancel button: cancels request
 
--- 15 of 16 --
+### Doctor View
 
-Doctor View:
 When the doctor clicks the “View” button of a
 patient in the connection page, it will go to the
 doctor view page. Then the doctor can look at the
@@ -278,6 +264,3 @@ at the patient’s log data but cannot change anything
 Family members can exit the view page by clicking
 the “Exit patient page” button at the bottom right
 corner at any page.
-
--- 16 of 16 --
-
