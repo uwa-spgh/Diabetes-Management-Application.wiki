@@ -2,7 +2,7 @@
 
 ## Installation Guide
 
-1. Navigate to the website: https://diabetes-management-application.vercel.app/
+1. Navigate to the website: https://diabetes-management-application-coral.vercel.app/
 2. Click the bottom middle icon, “Share”
 3. Click the “Add to Home Screen” button
 4. Once you finished last step you will see the application on your phone home screen
