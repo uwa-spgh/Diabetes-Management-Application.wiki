@@ -37,6 +37,11 @@ The setting button is at the upper right corner, and redirects the user to the s
 when clicked on. The setting page is similar to the onboarding page; users can edit their
 profile on this page. There will be two more buttons on this page. One is for users to save
 their settings; another one is used for logging out.
+After successfully creating an account, the user will be at their homepage (no need to log in).
+However, after that, if they close the app and reopen it, they will have to log in (with phone
+number and password). After that login, the user will be persistently logged in to the app (if
+they close the app, delete history, and reopen it, it will still show their homepage)
+
 
 ### Welcome Page
 
