@@ -1,5 +1,3 @@
-## Installation Guide
-
 1. Navigate to the website: https://diabetes-management-application-coral.vercel.app/
 
 For iPhone:
