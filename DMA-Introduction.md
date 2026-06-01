@@ -1,6 +1,4 @@
-# mHealth Diabetes Management Application
-
-This documentation covers installation and use of the application.
+This documentation covers installation and use of the mHealth Diabetes Management Application.
 
 ## Background
 
