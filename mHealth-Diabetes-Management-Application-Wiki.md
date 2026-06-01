@@ -1,10 +1,15 @@
-# mHealth Diabetes Management Application Wiki
-
 ## Installation Guide
 
 1. Navigate to the website: https://diabetes-management-application-coral.vercel.app/
+
+For iPhone:
 2. Click the bottom middle icon, “Share”
 3. Click the “Add to Home Screen” button
+
+For Android:
+2.
+3.
+
 4. Once you finished last step you will see the application on your phone home screen
 
 ## User Guide
@@ -17,10 +22,12 @@ support individuals with type 2 diabetes, particularly in low- and middle-income
 digital literacy, especially for middle-aged users with limited experience using mobile
 technology. The system is multilingual, lightweight, and capable of functioning offline. Users
 can register as patients, doctors, or family members.
+
 The patient's functions include recording their own data, setting reminders, and checking
 which doctors and family members are paying attention to their condition.
 The doctors and family members can select a link to the patient's page and view the patient's
 recorded data.
+
 If a user exits and closes the app, they will have to log in again.
 Users can view/add/edit their glucose, insulin, and general logs as well as add new reminders
 when they are offline.
@@ -29,7 +36,9 @@ when they are offline.
 
 The application supports two languages, which are English and Nepali. Users can switch
 languages to the upper left corner.
+
 The logo button at the upper middle navigates the user to their homepage when clicked on.
+
 The back button appears in the bottom left corner redirects the user to the previous page
 they were on, and only appears if there is a valid route e.g. moving from ‘Welcome’ page to
 ‘Login’ page, the back button will appear so the user can move back to the ‘Welcome’ page
