@@ -1,6 +1,4 @@
-## User Guide
-
-### Introduction
+## Introduction
 
 The aim of this project is to design and prototype a mobile health (mHealth) application to
 support individuals with type 2 diabetes, particularly in low- and middle-income countries
@@ -18,7 +16,7 @@ If a user exits and closes the app, they will have to log in again.
 Users can view/add/edit their glucose, insulin, and general logs as well as add new reminders
 when they are offline.
 
-### Function Demonstration
+## Function Demonstration
 
 The application supports two languages, which are English and Nepali. Users can switch
 languages to the upper left corner.
@@ -38,7 +36,7 @@ number and password). After that login, the user will be persistently logged in 
 they close the app, delete history, and reopen it, it will still show their homepage)
 
 
-### Welcome Page
+## Welcome Page
 
 In the welcome page users can register account.
 After you register, users can log in to the application.
@@ -47,7 +45,7 @@ Login Page:
 - Password
 - Show/Hide password feature
 
-### Registration Screen
+## Registration Screen
 
 4 fields required:
 - Phone number
@@ -65,7 +63,7 @@ o Doctor
 o Family
 Clicking “Register” Goes to Onboarding View
 
-### Onboarding Profiles
+## Onboarding Profiles
 
 Patient Onboarding/Profile
 Patient Profile Fields needed:
@@ -85,7 +83,7 @@ o Type 1
 o Type 2
 o Gestational
 
-### Doctor Onboarding/Profile
+## Doctor Onboarding/Profile
 
 Doctor Profile Fields needed:
 - Doctor ID (cannot be changed, unique)*
@@ -101,7 +99,7 @@ Family Member Profile Fields needed:
 - Date of Birth*
 - Address*
 
-### Home Page
+## Home Page
 
 Patient Home Page
 - Text field for username (Patient name)
@@ -119,7 +117,7 @@ users to a page where they can see the doctors and
 family members they have connected to, and any
 incoming requests for connections.
 
-### Doctor Home Page
+## Doctor Home Page
 
 - Text field for (Doctor name)
 - View Patients
@@ -135,13 +133,13 @@ page where they can view connections to patients,
 outgoing requests to patients and a search bar to
 look for patients to send requests to.
 
-### Setting Page
+## Setting Page
 
 Similar to the onboarding page, users can edit and
 save their profile on this page. Users also can log
 out of their accounts on this page.
 
-### Logging Data
+## Logging Data
 
 Logging Glucose
 - Calendar text
@@ -159,7 +157,7 @@ o Users should save data after logging and
 not move to other tabs, or else they will
 lose their data
 
-### Logging Insulin
+## Logging Insulin
 
 - Calendar text
 o Click to change date, to view previous
@@ -182,7 +180,7 @@ o Users should save data after logging and
 not move to other tabs, or else they will
 lose their data
 
-### Set Reminder
+## Set Reminder
 
 Users need to click the “Enable” button to received
 notifications on their phone
@@ -207,7 +205,7 @@ monthly
 - Cancel
 - Save
 
-### Patient Connections
+## Patient Connections
 
 Patient Connections Page
 Current Connections of any doctor or family
@@ -230,7 +228,7 @@ Outgoing requests are requests that have not been
 accepted or declined by a patient
 - Cancel button: cancels request
 
-### FamilyMember Connections
+## FamilyMember Connections
 
 Family members can add patient connection by
 searching for the patient's ID. Once you search for
@@ -245,7 +243,7 @@ Outgoing requests are requests that have not been
 accepted or declined by a patient
 - Cancel button: cancels request
 
-### Doctor View
+## Doctor View
 
 When the doctor clicks the “View” button of a
 patient in the connection page, it will go to the
