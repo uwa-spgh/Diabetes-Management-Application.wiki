@@ -1,5 +1,7 @@
 1. Navigate to the website: https://diabetes-management-application-coral.vercel.app/
 
+<img width="256" height="256" alt="diabetes management application" src="https://github.com/user-attachments/assets/82f6be16-b20f-488c-a3cd-c31bcba5aa04" align="right"/>
+
 For iPhone:
 
 2. Click the bottom middle icon, “Share”
