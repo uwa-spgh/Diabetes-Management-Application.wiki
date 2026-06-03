@@ -1,6 +1,6 @@
 1. Navigate to the website: https://diabetes-management-application-coral.vercel.app/
 
-<img width="256" height="256" alt="dma_qr" src="https://github.com/user-attachments/assets/3ef29896-9bea-4fed-a1dd-e38ee7865704" align="right"/>
+<img width="258" height="258" alt="dma_qr" src="https://github.com/user-attachments/assets/3ef29896-9bea-4fed-a1dd-e38ee7865704" align="right"/>
 
 For iPhone:
 
